@@ -14,7 +14,11 @@ Documentation is being expanded in the docs folder.
 
 ## Overview
 
-Shared observability library for .NET 9/10 applications using Azure Application Insights. It provides telemetry filtering, structured auditing, and job lifecycle telemetry that can be applied consistently across web and worker workloads. The repository publishes three NuGet packages covering the shared core plus host-specific adapters for ASP.NET Core and Worker Service hosting models. This package set is used across the wider repository estate to standardize telemetry behavior and audit visibility.
+Shared observability library for .NET 10/11 applications using Azure Application Insights. It provides telemetry filtering, structured auditing, and job lifecycle telemetry that can be applied consistently across web and worker workloads. The repository publishes three NuGet packages covering the shared core plus host-specific adapters for ASP.NET Core and Worker Service hosting models. This package set is used across the wider repository estate to standardize telemetry behavior and audit visibility.
+
+## Framework support and versioning
+
+The 2.0 release targets .NET 10 and .NET 11 and removes .NET 9 support. This is a breaking change for .NET 9 consumers; remain on the 1.x package line until upgrading the application to .NET 10 or later. Upgrade the core and host-specific adapter packages together.
 
 ## NuGet Packages
 

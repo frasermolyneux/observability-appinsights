@@ -4,7 +4,7 @@ This repository publishes Application Insights observability packages for teleme
 
 ## Runtime and layout
 
-- SDK: `10.0.301` from `global.json`; package and test projects target `net9.0` and `net10.0`.
+- SDK: `11.0.101` from `global.json`; package and test projects target `net10.0` and `net11.0`.
 - Solution: `src/MX.Observability.ApplicationInsights.slnx`.
 - Core package: `MX.Observability.ApplicationInsights`.
 - Adapters: `MX.Observability.ApplicationInsights.AspNetCore` and `MX.Observability.ApplicationInsights.WorkerService`.
