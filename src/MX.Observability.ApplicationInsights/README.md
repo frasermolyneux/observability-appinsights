@@ -1,6 +1,6 @@
 # MX.Observability.ApplicationInsights
 
-Hosting-agnostic core for the MX Observability libraries: configurable telemetry filter implementation, structured audit logging and scheduled job telemetry for .NET 9/10 applications using Azure Application Insights.
+Hosting-agnostic core for the MX Observability libraries: configurable telemetry filter implementation, structured audit logging and scheduled job telemetry for .NET 10/11 applications using Azure Application Insights.
 
 **You normally do not reference this package directly.** Reference one of the host-specific adapter packages instead, which transitively reference this core package and additionally wire the telemetry filter into the correct SDK pipeline:
 
