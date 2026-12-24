@@ -29,4 +29,5 @@ dotnet format src/MX.Observability.ApplicationInsights.slnx --verify-no-changes
 
 ## Documentation
 
+- [Shared delivery workflow](https://github.com/frasermolyneux/.github/blob/main/docs/delivery-workflow.md)
 - [Package overview and configuration](README.md)
